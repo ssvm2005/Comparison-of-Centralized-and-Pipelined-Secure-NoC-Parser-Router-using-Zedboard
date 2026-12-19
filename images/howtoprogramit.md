@@ -55,5 +55,3 @@ ILA (Integrated Logic Analyzer) captures internal FPGA signals in real time, all
 | Automated sweep  | Trigger `vio_sweep`             | 12 packets tested, `fail_cnt = 0`                 |
 
 The physical LEDs provide additional feedback for system heartbeat, port activity, ACL drops, parity errors and successful transactions.
-
-Pasted text(20261219-131709).txt
